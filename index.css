@@ -1,0 +1,68 @@
+
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+
+
+header{
+    /* background-color: yellow; */
+    color: blue;
+    display: flex;
+     height: 100px;
+     justify-content: space-between ;
+     padding: 0 100px;
+     align-items: center;
+}
+.navitems{
+
+    display: flex;
+     list-style: none;
+     gap: 20px;
+}
+
+.navlink>a{
+    text-decoration: none;
+    color: black;
+}
+.name{
+    font-size: 20px;
+    color: black;
+}
+
+.hero{
+    
+    padding: 0 100px;
+    
+    
+
+}
+.herotitle{
+    font-size: 60px;
+    
+}
+.herosubtitle{
+    font-size: 20px;
+    
+}
+.herotitle>span{
+    color: blue;
+}
+.viewmyprojectbtn{
+   color: aliceblue;
+   background-color: black;  
+   padding: 20px;  
+   border-radius: 5px;
+   font-size: 20px; 
+   
+}
+.work-section{
+    padding: 0 100px;
+     
+}
+
+.worknmame{
+    font-family: 'Times New Roman', Times, serif;
+}
